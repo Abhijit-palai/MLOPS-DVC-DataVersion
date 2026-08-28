@@ -20,5 +20,5 @@
 15. Now repeat step 10-12 for v3 of data.
 
 git log --oneline
-git checkout <hash> - git checkout master
+git checkout <hash> - git checkout main
 dvc pull
